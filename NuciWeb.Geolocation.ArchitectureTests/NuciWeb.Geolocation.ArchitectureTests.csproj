@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>NuciWeb.Geolocation.ArchitectureTests</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <ExcludeFromCodeCoverage>true</ExcludeFromCodeCoverage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.9.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.10.1" />
+    <PackageReference Include="NUnit" Version="5.0.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.3.1" />
+    <PackageReference Include="TngTech.ArchUnitNET.NUnit" Version="0.13.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../NuciWeb.Geolocation/NuciWeb.Geolocation.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="../NuciWeb.Geolocation/**/*.cs" Exclude="../NuciWeb.Geolocation/bin/**/*.cs;../NuciWeb.Geolocation/obj/**/*.cs">
+      <LogicalName>ProductionSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.UnitTests/**/*.cs" Exclude="../NuciWeb.Geolocation.UnitTests/bin/**/*.cs;../NuciWeb.Geolocation.UnitTests/obj/**/*.cs">
+      <LogicalName>UnitTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.ArchitectureTests/**/*.cs" Exclude="../NuciWeb.Geolocation.ArchitectureTests/bin/**/*.cs;../NuciWeb.Geolocation.ArchitectureTests/obj/**/*.cs">
+      <LogicalName>ArchitectureTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.IntegrationTests/**/*.cs" Exclude="../NuciWeb.Geolocation.IntegrationTests/bin/**/*.cs;../NuciWeb.Geolocation.IntegrationTests/obj/**/*.cs">
+      <LogicalName>IntegrationTestSources/%(RecursiveDir)%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.slnx">
+      <LogicalName>ProjectFiles/NuciWeb.Geolocation.slnx</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation/NuciWeb.Geolocation.csproj">
+      <LogicalName>ProjectFiles/NuciWeb.Geolocation/NuciWeb.Geolocation.csproj</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.UnitTests/NuciWeb.Geolocation.UnitTests.csproj">
+      <LogicalName>ProjectFiles/NuciWeb.Geolocation.UnitTests/NuciWeb.Geolocation.UnitTests.csproj</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.ArchitectureTests/NuciWeb.Geolocation.ArchitectureTests.csproj">
+      <LogicalName>ProjectFiles/NuciWeb.Geolocation.ArchitectureTests/NuciWeb.Geolocation.ArchitectureTests.csproj</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="../NuciWeb.Geolocation.IntegrationTests/NuciWeb.Geolocation.IntegrationTests.csproj">
+      <LogicalName>ProjectFiles/NuciWeb.Geolocation.IntegrationTests/NuciWeb.Geolocation.IntegrationTests.csproj</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
