@@ -108,14 +108,16 @@ nuciweb.geolocation/
 dotnet restore NuciWeb.Geolocation.slnx
 
 # Build the solution
-dotnet build NuciWeb.Geolocation.slnx
+dotnet build NuciWeb.Geolocation.slnx -p:EnableSourceControlManagerQueries=false
 
 # Run all tests
-dotnet test NuciWeb.Geolocation.slnx
+dotnet test NuciWeb.Geolocation.slnx -p:EnableSourceControlManagerQueries=false
 
 # Run with coverage
-dotnet test NuciWeb.Geolocation.slnx --collect:"XPlat Code Coverage"
+dotnet test NuciWeb.Geolocation.slnx --collect:"XPlat Code Coverage" -p:EnableSourceControlManagerQueries=false
 ```
+
+The `EnableSourceControlManagerQueries=false` property works around the current SDK git-task failure caused by the repository's unsupported `objectformat` extension.
 
 ## Related Documentation
 
