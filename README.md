@@ -239,12 +239,17 @@ See the [Architecture Documentation](./ARCHITECTURE.md) for the system context, 
 
 ## 📚 Documentation
 
+The repository documentation provides a comprehensive, evidence-based guide to the public API, behaviour, architecture, flows, testing, and maintenance of NuciWeb.Geolocation.
+
 | Resource | Description |
 |----------|-------------|
-| [docs/INDEX.md](./docs/INDEX.md) | Documentation catalogue and navigation aids |
+| [docs/INDEX.md](./docs/INDEX.md) | Master documentation catalogue and navigation aids |
+| [docs/quick-start.md](./docs/quick-start.md) | Getting started with installation and the first lookup |
+| [docs/api-reference/INDEX.md](./docs/api-reference/INDEX.md) | Public API type and member reference |
 | [docs/architecture.md](./docs/architecture.md) | Detailed architecture complementing `ARCHITECTURE.md` |
-| [docs/repository-overview.md](./docs/repository-overview.md) | Purpose, scope, and entry points |
-| [docs/repository-structure.md](./docs/repository-structure.md) | Source tree layout and naming conventions |
+| [docs/flows/geolocation-lookup.md](./docs/flows/geolocation-lookup.md) | End-to-end lookup execution flow |
+| [docs/testing.md](./docs/testing.md) | Test strategy, suites, and coverage gaps |
+| [docs/change-guide.md](./docs/change-guide.md) | Safe modification guide for common changes |
 
 ## 📜 Code of Conduct
 
