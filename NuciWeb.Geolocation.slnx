@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NuciWeb.Geolocation/NuciWeb.Geolocation.csproj" />
+  <Project Path="NuciWeb.Geolocation.ArchitectureTests/NuciWeb.Geolocation.ArchitectureTests.csproj" />
+  <Project Path="NuciWeb.Geolocation.IntegrationTests/NuciWeb.Geolocation.IntegrationTests.csproj" />
+  <Project Path="NuciWeb.Geolocation.UnitTests/NuciWeb.Geolocation.UnitTests.csproj" />
+</Solution>
